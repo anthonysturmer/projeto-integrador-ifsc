@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titulo": "Praia da Joaquina",
+    "localizacao": "Leste da ilha",
+    "descricao": "Uma das praias mais conhecidas de Florianópolis, famosa pelas dunas, pelo surfe e pela paisagem aberta junto ao mar.",
+    "tags": ["Praia", "Natureza"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Lagoa da Conceição",
+    "localizacao": "Centro-leste da ilha",
+    "descricao": "Uma das regiões mais movimentadas da ilha, com lagoa, restaurantes, bares, trilhas e acesso a diferentes praias.",
+    "tags": ["Natureza", "Gastronomia"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Praia Mole",
+    "localizacao": "Leste da ilha",
+    "descricao": "Praia cercada por morros e vegetação, conhecida pelas ondas e pelo ambiente descontraído, especialmente entre praticantes de surfe.",
+    "tags": ["Praia", "Surfe"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Santo Antônio de Lisboa",
+    "localizacao": "Norte da ilha",
+    "descricao": "Bairro histórico com arquitetura de influência açoriana, restaurantes de frutos do mar e uma vista muito bonita da Baía Norte.",
+    "tags": ["História", "Cultura"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Ribeirão da Ilha",
+    "localizacao": "Sul da ilha",
+    "descricao": "Uma das regiões mais tradicionais de Florianópolis, conhecida pela herança açoriana, pela paisagem tranquila e pela produção de ostras.",
+    "tags": ["História", "Gastronomia"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Ilha do Campeche",
+    "localizacao": "Sul da ilha",
+    "descricao": "Ilha de águas claras e praias preservadas, procurada para passeios, contato com a natureza e trilhas.",
+    "tags": ["Praia", "Natureza"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 7,
+    "titulo": "Fortaleza de São José da Ponta Grossa",
+    "localizacao": "Norte da ilha",
+    "descricao": "Fortificação histórica construída no período colonial, com vista para a Baía Norte e para a região de Jurerê.",
+    "tags": ["História", "Cultura"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 8,
+    "titulo": "Mercado Público de Florianópolis",
+    "localizacao": "Centro",
+    "descricao": "Tradicional ponto de encontro no centro da cidade, com comércio, restaurantes e espaços para conhecer a vida urbana local.",
+    "tags": ["Gastronomia", "Cultura"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Ponte Hercílio Luz",
+    "localizacao": "Centro",
+    "descricao": "Um dos principais símbolos de Florianópolis, a ponte histórica oferece uma das paisagens mais reconhecíveis da cidade.",
+    "tags": ["História", "Fotografia"],
+    "imagem": "src/assets/florianopolis.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "Dunas da Joaquina",
+    "localizacao": "Leste da ilha",
+    "descricao": "Grande área de dunas próxima à Praia da Joaquina, conhecida pelas paisagens de areia e pela prática de sandboard.",
+    "tags": ["Natureza", "Aventura"],
+    "imagem": "src/assets/florianopolis.jpg"
+  }
+]

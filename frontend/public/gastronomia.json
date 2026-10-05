@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titulo": "Sabores da Lagoa",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "Espaço gastronômico para experimentar pratos variados em uma das regiões mais conhecidas de Florianópolis.",
+    "tags": ["Restaurante", "Lagoa"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Cantinho da Ostra",
+    "localizacao": "Ribeirão da Ilha",
+    "descricao": "Lugar dedicado à culinária do mar, com destaque para pratos inspirados na tradição gastronômica do sul da ilha.",
+    "tags": ["Frutos do mar", "Tradicional"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Café do Centro",
+    "localizacao": "Centro",
+    "descricao": "Café para uma pausa durante o passeio pelo centro, com opções de bebidas, lanches e doces.",
+    "tags": ["Café", "Lanches"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Sabores de Santo Antônio",
+    "localizacao": "Santo Antônio de Lisboa",
+    "descricao": "Espaço gastronômico em uma região histórica, ideal para combinar uma refeição com o passeio pela orla.",
+    "tags": ["Restaurante", "História"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Comida Caseira da Ilha",
+    "localizacao": "Trindade",
+    "descricao": "Restaurante com proposta simples e acolhedora, com pratos variados para uma refeição cotidiana sem complicação.",
+    "tags": ["Restaurante", "Caseira"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Bistrô do Campeche",
+    "localizacao": "Campeche",
+    "descricao": "Lugar para comer depois da praia, com ambiente descontraído e opções para diferentes momentos do dia.",
+    "tags": ["Bistrô", "Praia"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 7,
+    "titulo": "Mercado de Sabores",
+    "localizacao": "Centro",
+    "descricao": "Espaço com diferentes opções de comida e bebida, indicado para quem quer provar estilos variados em um só lugar.",
+    "tags": ["Gastronomia", "Variedade"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 8,
+    "titulo": "Cozinha Vegetal Floripa",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "Espaço focado em pratos à base de vegetais, com opções para quem procura uma refeição mais leve e criativa.",
+    "tags": ["Vegano", "Saudável"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Pizzaria da Barra",
+    "localizacao": "Barra da Lagoa",
+    "descricao": "Opção descontraída para comer depois de um dia de praia, com pizzas e outros pratos para compartilhar.",
+    "tags": ["Pizza", "Casual"],
+    "imagem": "src/assets/comida.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "Doce da Ilha",
+    "localizacao": "Jurerê",
+    "descricao": "Espaço para café e sobremesa, ideal para uma parada tranquila durante um passeio pelo norte da ilha.",
+    "tags": ["Café", "Sobremesas"],
+    "imagem": "src/assets/comida.jpg"
+  }
+]

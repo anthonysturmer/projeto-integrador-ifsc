@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titulo": "Hotel Centro Floripa",
+    "localizacao": "Centro",
+    "descricao": "Opção prática para quem quer ficar perto do centro histórico, do Mercado Público, da rodoviária e de diferentes serviços da cidade.",
+    "tags": ["Hotel", "Centro"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Pousada da Lagoa",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "Hospedagem em uma das regiões mais movimentadas da ilha, com fácil acesso a restaurantes, praias, trilhas e comércio local.",
+    "tags": ["Pousada", "Natureza"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Hostel da Praia",
+    "localizacao": "Barra da Lagoa",
+    "descricao": "Alternativa econômica para viajantes que querem ficar perto da praia e conhecer outras pessoas durante a viagem.",
+    "tags": ["Hostel", "Econômico"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Pousada do Campeche",
+    "localizacao": "Campeche",
+    "descricao": "Uma opção para quem prefere ficar próximo à praia e aproveitar uma região com cafés, restaurantes e clima mais tranquilo.",
+    "tags": ["Pousada", "Praia"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Hotel Beira-Mar",
+    "localizacao": "Norte da ilha",
+    "descricao": "Hospedagem voltada para quem procura proximidade com praias e uma estadia com clima de férias à beira do mar.",
+    "tags": ["Hotel", "Praia"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Hostel da Conceição",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "Ambiente descontraído em uma região conhecida pela vida noturna, pela gastronomia e pela variedade de atividades ao ar livre.",
+    "tags": ["Hostel", "Jovem"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 7,
+    "titulo": "Pousada de Santo Antônio",
+    "localizacao": "Santo Antônio de Lisboa",
+    "descricao": "Hospedagem em uma área histórica da ilha, cercada por restaurantes, construções tradicionais e paisagens da Baía Norte.",
+    "tags": ["Pousada", "História"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 8,
+    "titulo": "Hotel Jurerê",
+    "localizacao": "Jurerê",
+    "descricao": "Opção para quem deseja ficar em uma das regiões mais conhecidas do norte de Florianópolis, perto da praia e de restaurantes.",
+    "tags": ["Hotel", "Norte da ilha"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Casa de Temporada Sul da Ilha",
+    "localizacao": "Sul da ilha",
+    "descricao": "Alternativa para famílias ou grupos que procuram mais espaço e independência durante a estadia em Florianópolis.",
+    "tags": ["Casa", "Família"],
+    "imagem": "src/assets/hotel.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "Hospedagem Econômica do Continente",
+    "localizacao": "Continente",
+    "descricao": "Opção para quem busca uma estadia com custo mais baixo e acesso relativamente fácil à região central da capital.",
+    "tags": ["Econômico", "Hotel"],
+    "imagem": "src/assets/hotel.jpg"
+  }
+]
