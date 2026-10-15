@@ -2,13 +2,54 @@
   import Home from "./components/home.svelte";
   import SideBar from "./components/side-bar.svelte";
   import Feed from "./components/feed.svelte";
-
-
+  import Cadastro from "./components/cadastro.svelte";
+  import Entrar from "./components/entrar.svelte";
+  import Profile from "./components/profile.svelte";
   
   let open_sidebar = $state(false)
   let current_section = $state("home")
 
+  let cadastrado = $state(!!localStorage.getItem("access_token"));
+
+    $effect(() => {
+        function atualizar_login() {
+            cadastrado = !!localStorage.getItem("access_token");
+        }
+
+        window.addEventListener("storage", atualizar_login);
+
+        return () => {
+            window.removeEventListener("storage", atualizar_login);
+        };
+    });
+
+  
+  let menu_cadastrar = $state(false)
+  let menu_entrar = $state(false)
+  let menu_perfil = $state(false)
+
 </script>
+
+
+{#if  menu_cadastrar === true} 
+
+<Cadastro fechar_menu={() => menu_cadastrar = false}/>
+
+{/if}
+
+
+{#if  menu_entrar === true} 
+
+<Entrar fechar_menu={() => menu_entrar = false}/>
+
+{/if}
+
+{#if  menu_perfil === true} 
+
+<Profile fechar_menu={() => menu_perfil = false}/>
+
+{/if}
+
 
 
 {#if current_section === "home"} 
@@ -66,16 +107,24 @@
 {/if}
 
 
+    {#if cadastrado === true} 
+        <button  onclick={() => menu_perfil = true }>
+        <svg class="profile-icon" xmlns="http://www.w3.org/2000/svg" width="34" height="34" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+              <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+        </svg>
+        </button>
 
 
+    {:else}
 
+        <div class="profile-buttons">
+          <button class="log-in-button" onclick={() => menu_entrar = true }>log in</button>
+          <button class="sign-up-button" onclick={() => menu_cadastrar = true}>sign up</button>
+        </div>
 
+    {/if}
 
-
-<svg class="profile-icon" xmlns="http://www.w3.org/2000/svg" width="34" height="34" fill="currentColor" viewBox="0 0 16 16">
-      <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
-      <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
-</svg>
 
 </div>
 
@@ -137,5 +186,31 @@ button {
   
 }
 
+.log-in-button {
+  padding: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.42);
+  padding-left: 10px;
+  padding-right: 10px;
+  font-weight: 600;
+  color: rgb(115, 115, 115);
+}
 
+.sign-up-button {
+  padding: 6px;
+  border: 0px;
+  background-color: rgb(35, 89, 181);
+  color: white;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-weight: 600;
+}
+
+.profile-buttons {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  gap: 12px;
+  top: 15px;
+  right: 22px;
+}
 </style>

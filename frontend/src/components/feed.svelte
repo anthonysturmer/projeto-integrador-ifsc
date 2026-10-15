@@ -1,37 +1,215 @@
-<!--======================================================================================  
-=== AQUI A IA FOI UTILIZADA PARA MELHORAR A APARÊNCIA DOS CARDS, E TORNA-LOS REPONSIVOS: 
-========================================================================================-->
+<!--========================================================================================================
+=== AQUI A IA FOI UTILIZADA PARA MELHORAR A APARÊNCIA DOS CARDS, TORNA-LOS REPONSIVOS E PARA FAZER A API: 
+=========================================================================================================-->
 
 
 <script>
-  import { onMount } from "svelte";
-
+    import floripa from "../assets/floripa.jpg";
 
     let posts = $state([])
+
+    let erro = $state("");
+    
+    let favoritos =  $state([]);
+
     let { current_section } = $props()
 
+    const token = localStorage.getItem("access_token");
 
-    async function  carregar_posts() {
 
-        const resposta = await fetch(`/${current_section}.json`)
-        posts = await resposta.json()
-        
+
+    const API_URL = import.meta.env.DEV
+        ? "http://127.0.0.1:8000"
+        : "";
+
+async function carregar_posts(categoria) {
+    const token = localStorage.getItem("access_token");
+
+    if (categoria === "favoritos" && !token) {
+        posts = [];
+        favoritos = [];
+        alert("Faça login para ver seus favoritos.");
+        return;
     }
 
-    onMount(carregar_posts())
+    const rota = categoria === "favoritos"
+        ? "/api/favoritos"
+        : `/api/cards/${categoria}`;
+
+    try {
+        const resposta = await fetch(`${API_URL}${rota}`, {
+            headers: categoria === "favoritos"
+                ? { Authorization: `Bearer ${token}` }
+                : {}
+        });
+
+        const dados = await resposta.json();
+
+        if (!resposta.ok) {
+            throw new Error(dados.detail || "Erro ao carregar os cards.");
+        }
+
+        posts = dados;
+
+
+        if (categoria === "favoritos") {
+            favoritos = dados.map(
+                post => `${post.categoria}:${post.id}`
+            );
+        } else if (token) {
+            const respostaFavoritos = await fetch(
+                `${API_URL}/api/favoritos`,
+                {
+                    headers: {
+                        Authorization: `Bearer ${token}`
+                    }
+                }
+            );
+
+            if (!respostaFavoritos.ok) {
+                throw new Error("Erro ao carregar os favoritos.");
+            }
+
+            const dadosFavoritos = await respostaFavoritos.json();
+
+            favoritos = dadosFavoritos.map(
+                post => `${post.categoria}:${post.id}`
+            );
+        } else {
+            favoritos = [];
+        }
+
+        erro = "";
+    } catch (error) {
+        posts = [];
+        erro = error.message || "Erro ao conectar com o servidor.";
+    }
+}
+
+
+async function favoritar(post) {
+    const token = localStorage.getItem("access_token");
+
+    if (!token) {
+        alert("Faça login para adicionar aos favoritos!");
+        return;
+    }
+    const categoria = current_section === "favoritos"
+        ? post.categoria
+        : current_section;
+
+    const identificador = `${categoria}:${post.id}`;
+    const jaFavoritado = favoritos.includes(identificador);
+
+    try {
+        const resposta = await fetch(
+            jaFavoritado
+                ? `${API_URL}/api/favoritos/${categoria}/${post.id}`
+                : `${API_URL}/api/favoritos`,
+            {
+                method: jaFavoritado ? "DELETE" : "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Authorization": `Bearer ${token}`
+                },
+                ...(!jaFavoritado && {
+                    body: JSON.stringify({
+                        categoria,
+                        card_id: post.id
+                    })
+                })
+            }
+        );
+
+        const dados = await resposta.json().catch(() => ({}));
+
+        if (!resposta.ok) {
+            throw new Error(
+                dados.detail || "Não foi possível atualizar o favorito."
+            );
+        }
+
+        if (jaFavoritado) {
+            favoritos = favoritos.filter(
+                item => item !== identificador
+            );
+
+
+            if (current_section === "favoritos") {
+                posts = posts.filter(item => item.id !== post.id);
+            }
+        } else {
+            favoritos = [...favoritos, identificador];
+        }
+
+    } catch (error) {
+        alert(error.message || "Erro ao conectar com o servidor.");
+    }
+}
+
+
+
+
+
+    $effect(() => {
+        carregar_posts(current_section);
+    });
+
+
+    function eh_favorito(post) {
+      const categoria = current_section === "favoritos"
+        ? post.categoria
+        : current_section;
+
+    return favoritos.includes(`${categoria}:${post.id}`);      
+    }
+
 </script>
 
 
 <section>
-
-{#if current_section === "turismo"}
+{#if current_section === "praias"}
 
     <div class="top-buttons">
         <button>Todos</button>
-        <button>Praias</button>
+        <button>Norte</button>
+        <button>Leste</button>
+        <button>Sul</button>
+    </div>
+
+{:else if current_section === "parques"}
+
+    <div class="top-buttons">
+        <button>Todos</button>
+        <button>Gratuito</button>
         <button>Natureza</button>
-        <button>História</button>
-        <button>Família</button>
+    </div>
+
+{:else if current_section === "historicos"}
+
+    <div class="top-buttons">
+        <button>Todos</button>
+        <button>Gratuito</button>
+        <button>Pago</button>
+    </div>
+
+{:else if current_section === "trilhas"}
+
+    <div class="top-buttons">
+        <button>Todos</button>
+        <button>Fácil</button>
+        <button>Média</button>
+        <button>Difícil</button>
+    </div>
+
+{:else if current_section === "gastronomia"}
+
+    <div class="top-buttons">
+        <button>Todos</button>
+        <button>Restaurantes</button>
+        <button>Cafés</button>
+        <button>Bares</button>
+        <button>Vegano</button>
     </div>
 
 {:else if current_section === "hospedagem"}
@@ -41,21 +219,36 @@
         <button>Hotéis</button>
         <button>Pousadas</button>
         <button>Hostels</button>
-        <button>Casas</button>
+        <button>Resorts</button>
     </div>
 
-{:else if current_section === "gastronomia"}
 
-    <div class="top-buttons">
-        <button>Todos</button>
-        <button>Restaurantes</button>
-        <button>Cafés</button>
-        <button>Vegano</button>
-        <button>Pizza</button>
-        <button>Frutos do mar</button>
-    </div>
+{:else if current_section === "favoritos"}
+
+    <p>Favoritos</p>
+
+{:else if current_section === "sobre"}
+
+<h2>Sobre o Guia Floripa</h2>
+
+    <p>
+        Este projeto foi desenvolvido para o curso técnico de Informática para Internet do 
+        IFSC. O objetivo do Guia é apresentar informações sobre Florianópolis e apoiar turistas 
+        na descoberta da ilha.
+    </p>
+
+    <img  src={floripa}>
+
+    <h3>Créditos:</h3>
+    
+    <ul class="creditos-lista">
+        <li>Anthony Gabriel Stürmer</li>
+        <li>Macineide Tavares</li>
+    </ul>
+
 
 {/if}
+
 
     {#each posts as post}
     
@@ -78,9 +271,24 @@
 
             </div>
         </div>
-        <button class="botao-favorito" title="favorito">
+        <button 
+        class="botao-favorito" 
+        title="Adicionar aos favoritos"
+        onclick={() => favoritar(post)}>
 
-            <svg class="hearth-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+            <svg
+                class="hearth-icon"
+                class:favoritado={eh_favorito(post)}
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill={eh_favorito(post) ? "currentColor" : "none"}
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+            >
+                <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/>
+            </svg>
 
         </button>
     </div>
@@ -103,6 +311,10 @@
     transition:
         transform 0.2s ease,
 
+}
+
+.hearth-icon.favoritado {
+    color: #e5484d;
 }
 
 .botao-favorito:hover .hearth-icon{
@@ -264,7 +476,7 @@ section {
 
 .description {
     margin: 0;
-
+    max-width: 90%;
     font-size: 0.9rem;
     line-height: 1.45;
 
@@ -323,6 +535,8 @@ section {
 
     .description {
         font-size: 0.85rem;
+        max-width: 100%;
+        margin-bottom: 20px
     }
 
 }

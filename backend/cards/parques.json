@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titulo": "Água Show Park",
+    "localizacao": "Ingleses do Rio Vermelho",
+    "descricao": "O Água Show Park é um parque aquático localizado no norte de Florianópolis, com piscinas, toboáguas e atrações voltadas para diferentes faixas etárias. O complexo possui uma grande área de lazer e oferece uma alternativa de entretenimento para famílias e grupos de amigos, especialmente durante os meses mais quentes do ano. Por ser um parque de atrações, o acesso é realizado mediante ingresso.",
+    "tags": ["Pago"],
+    "imagem": "/imagens/agua-show.jpeg"
+  },
+  {
+    "id": 2,
+    "titulo": "Parque Ecológico do Córrego Grande",
+    "localizacao": "Córrego Grande",
+    "descricao": "Também conhecido como Horto Florestal, o Parque Ecológico do Córrego Grande é uma grande área verde em uma região bastante urbanizada de Florianópolis. O espaço possui trilhas, lagos, áreas para caminhada e locais de lazer, além de uma diversidade significativa de espécies da fauna e flora. É uma opção agradável para caminhar, descansar e ter contato com a natureza sem precisar se afastar das áreas centrais da cidade.",
+    "tags": ["Gratuito", "Natureza"],
+    "imagem": "/imagens/corrego-grande.jpeg"
+  },
+  {
+    "id": 3,
+    "titulo": "Parque Estadual do Rio Vermelho",
+    "localizacao": "Rio Vermelho",
+    "descricao": "O Parque Estadual do Rio Vermelho ocupa uma extensa área de vegetação no leste de Florianópolis e tem como principal objetivo a conservação dos ecossistemas da região. O local reúne ambientes naturais, áreas de educação ambiental e diferentes possibilidades de visitação, permitindo conhecer de perto parte da biodiversidade da ilha. É uma alternativa especialmente interessante para quem procura um passeio mais voltado à natureza.",
+    "tags": ["Natureza"],
+    "imagem": "/imagens/rio-vermelho.jpeg"
+  },
+  {
+    "id": 4,
+    "titulo": "Parque Natural Municipal da Lagoa do Peri",
+    "localizacao": "Armação do Pântano do Sul",
+    "descricao": "A Lagoa do Peri está inserida em uma extensa área protegida no sul de Florianópolis e combina lagoa, Mata Atlântica, restinga e diferentes ambientes naturais. O local possui áreas destinadas ao lazer e ao contato com a natureza, além de trilhas e outros atrativos próximos. É um dos principais destinos da cidade para quem procura um passeio ao ar livre cercado por paisagens naturais.",
+    "tags": ["Gratuito", "Natureza"],
+    "imagem": "/imagens/lagoa-do-peri.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Parque Natural Municipal das Dunas da Lagoa da Conceição",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "O Parque Natural Municipal das Dunas da Lagoa da Conceição protege um importante conjunto de dunas e áreas naturais da região leste da ilha. A paisagem é formada por extensas áreas de areia e vegetação de restinga, criando um ambiente bastante diferente das áreas urbanizadas ao redor. É uma boa opção para observar a paisagem, caminhar e conhecer um dos ecossistemas característicos do litoral de Florianópolis.",
+    "tags": ["Natureza"],
+    "imagem": "/imagens/dunas-da-lagoa.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Parque Natural Municipal da Lagoinha do Leste",
+    "localizacao": "Pântano do Sul",
+    "descricao": "O Parque Natural Municipal da Lagoinha do Leste protege uma das áreas costeiras mais preservadas de Florianópolis. O parque reúne praia, mata, lagoa, montanhas e costões rochosos, proporcionando uma paisagem bastante marcante. O acesso é feito por trilhas e o local é indicado principalmente para visitantes que desejam explorar áreas naturais e fazer caminhadas em uma região menos urbanizada da ilha.",
+    "tags": ["Natureza"],
+    "imagem": "/imagens/lagoinha-do-leste.jpg"
+  },
+  {
+    "id": 7,
+    "titulo": "Parque Natural Municipal do Manguezal do Itacorubi",
+    "localizacao": "Itacorubi",
+    "descricao": "O Manguezal do Itacorubi é uma importante área natural localizada próxima a regiões bastante urbanizadas de Florianópolis. O parque protege um ecossistema de manguezal e desempenha um papel importante na conservação da biodiversidade e dos recursos hídricos da região. O espaço é especialmente interessante para quem deseja conhecer um ambiente natural pouco comum para quem está acostumado com áreas urbanas.",
+    "tags": ["Natureza"],
+    "imagem": "/imagens/manguezal-itacorubi.jpg"
+  },
+  {
+    "id": 8,
+    "titulo": "Parque de Coqueiros",
+    "localizacao": "Coqueiros",
+    "descricao": "O Parque de Coqueiros é uma área pública de lazer localizada na parte continental de Florianópolis, com espaços abertos e áreas destinadas à prática de atividades físicas e ao descanso. A proximidade com a Baía Sul proporciona uma paisagem agradável, enquanto sua estrutura torna o parque uma alternativa para caminhadas, exercícios e passeios em família. É uma opção prática para quem está na região continental da cidade.",
+    "tags": ["Gratuito"],
+    "imagem": "/imagens/coqueiros.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Parque da Luz",
+    "localizacao": "Centro",
+    "descricao": "O Parque da Luz ocupa uma área verde junto à cabeceira insular da Ponte Hercílio Luz e oferece uma perspectiva diferente de uma das estruturas mais conhecidas de Florianópolis. O espaço é utilizado para caminhadas, descanso e atividades ao ar livre, além de proporcionar uma vista privilegiada para a ponte e para a Baía Norte. Sua localização próxima ao centro facilita a visita durante um passeio pela região histórica da cidade.",
+    "tags": ["Gratuito"],
+    "imagem": "/imagens/parque-da-luz.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "Jardim Botânico de Florianópolis",
+    "localizacao": "Itacorubi",
+    "descricao": "O Jardim Botânico de Florianópolis é um espaço dedicado à conservação, educação ambiental e valorização da flora, oferecendo uma oportunidade de conhecer diferentes espécies vegetais em uma área verde dentro da cidade. O local combina lazer e educação ambiental e pode ser uma alternativa tranquila para quem deseja fazer um passeio ao ar livre. É especialmente interessante para visitantes que gostam de plantas, biodiversidade e espaços mais calmos.",
+    "tags": ["Gratuito", "Natureza"],
+    "imagem": "/imagens/jardim-botanico.png"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titulo": "Trilha da Costa da Lagoa",
+    "localizacao": "Costa da Lagoa da Conceição",
+    "descricao": "A Trilha da Costa da Lagoa acompanha a margem leste da Lagoa da Conceição e atravessa áreas de Mata Atlântica, passando por pequenas comunidades tradicionais, antigas construções e trechos com vistas para a lagoa. O percurso possui diversos pontos de interesse histórico e natural e pode ser combinado com o transporte de barco que atende a comunidade da Costa da Lagoa.",
+    "tags": ["Média"],
+    "imagem": "/imagens/costa-da-lagoa.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Trilha da Lagoinha do Leste",
+    "localizacao": "Pântano do Sul",
+    "descricao": "Uma das trilhas mais conhecidas de Florianópolis, o caminho até a Lagoinha do Leste atravessa áreas de Mata Atlântica e leva a uma das praias mais preservadas da ilha. O percurso inclui trechos inclinados e exige maior esforço físico, mas recompensa o visitante com vistas panorâmicas e o contato com uma região de natureza bastante preservada.",
+    "tags": ["Difícil"],
+    "imagem": "/imagens/agoinha-do-leste.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Trilha do Naufragados",
+    "localizacao": "Caieira da Barra do Sul",
+    "descricao": "A Trilha do Naufragados atravessa a vegetação do extremo sul da ilha até chegar à Praia de Naufragados. Ao longo do caminho, o visitante encontra áreas de Mata Atlântica e diferentes pontos de observação da paisagem costeira. Na região também existem ruínas e elementos ligados à história local, tornando o passeio interessante tanto pela natureza quanto pelo patrimônio histórico.",
+    "tags": ["Média"],
+    "imagem": "/imagens/naufragados.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Trilha da Praia do Gravatá",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "A Trilha da Praia do Gravatá é um percurso relativamente curto que leva a uma pequena praia localizada entre a Joaquina e a Praia Mole. O caminho passa por vegetação nativa e apresenta trechos com vistas para o oceano e para a costa leste da ilha. É uma boa opção para quem deseja conhecer uma praia mais reservada sem enfrentar uma caminhada excessivamente longa.",
+    "tags": ["Fácil"],
+    "imagem": "/imagens/gravata.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Trilha da Galheta",
+    "localizacao": "Barra da Lagoa",
+    "descricao": "A Trilha da Galheta conecta a região da Barra da Lagoa à Praia da Galheta e atravessa áreas de vegetação nativa, com alguns trechos de subida e descida. O percurso proporciona vistas para o litoral e para as montanhas próximas, além de permitir conhecer uma das praias mais preservadas da região leste de Florianópolis.",
+    "tags": ["Média"],
+    "imagem": "/imagens/galheta.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Trilha do Morro das Aranhas",
+    "localizacao": "Praia de Santinho",
+    "descricao": "Localizada próxima à Praia do Santinho, a Trilha do Morro das Aranhas percorre áreas de vegetação e elevações que oferecem vistas amplas da costa norte e leste da ilha. O caminho possui trechos de maior inclinação e terreno irregular, exigindo atenção durante a caminhada. O passeio também permite observar diferentes formações naturais e paisagens da região do Santinho.",
+    "tags": ["Difícil"],
+    "imagem": "/imagens/morro-das-aranhas.jpg"
+  },
+  {
+    "id": 7,
+    "titulo": "Trilha do Poção",
+    "localizacao": "Córrego Grande",
+    "descricao": "A Trilha do Poção fica em uma área de Mata Atlântica próxima ao bairro Córrego Grande e leva a um conhecido ponto de banho natural. O percurso é cercado por vegetação e possui trechos com pedras e raízes, mas é relativamente curto. É uma alternativa interessante para quem quer fazer uma caminhada em meio à natureza sem precisar se afastar muito das áreas urbanizadas da cidade.",
+    "tags": ["Fácil"],
+    "imagem": "/imagens/pocao.jpeg"
+  },
+  {
+    "id": 8,
+    "titulo": "Trilha do Morro do Lampião",
+    "localizacao": "Campeche",
+    "descricao": "A Trilha do Morro do Lampião leva a um dos pontos com vista panorâmica sobre a região do Campeche e do sul da ilha. O percurso possui trechos de subida e passa por áreas de vegetação, com a paisagem se abrindo conforme o visitante ganha altitude. No topo, é possível observar uma grande extensão da costa e da planície do Campeche.",
+    "tags": ["Média"],
+    "imagem": "/imagens/morro-do-lampiao.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Trilha do Morro da Lagoa",
+    "localizacao": "Morro da Lagoa",
+    "descricao": "A Trilha do Morro da Lagoa percorre áreas de vegetação próximas à Lagoa da Conceição e oferece diferentes pontos de observação da paisagem. O caminho apresenta trechos de inclinação mais acentuada e terreno irregular, exigindo preparo para a caminhada. A altitude proporciona vistas que abrangem a lagoa, os morros e diferentes partes da região leste de Florianópolis.",
+    "tags": ["Difícil"],
+    "imagem": "/imagens/morro-da-lagoa.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "Trilha da Praia do Matadeiro",
+    "localizacao": "Armação do Pântano do Sul",
+    "descricao": "O acesso à Praia do Matadeiro pode ser feito por uma trilha curta que parte da região da Armação e atravessa a vegetação costeira. O caminho é relativamente simples e apresenta paisagens naturais logo nos primeiros minutos de caminhada. A proximidade com a Praia da Armação também permite combinar os dois locais no mesmo passeio.",
+    "tags": ["Fácil"],
+    "imagem": "/imagens/matadeiro.jpeg"
+  }
+]

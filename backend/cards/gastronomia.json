@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titulo": "Mamma Veg Floripa",
+    "localizacao": "Estreito",
+    "descricao": "O Mamma Veg é um restaurante de gastronomia vegana que oferece refeições caseiras e variadas, com pratos inspirados em diferentes estilos da culinária brasileira. O espaço é uma alternativa interessante para quem procura uma refeição completa sem ingredientes de origem animal, com opções para almoço e diferentes preparações ao longo da semana.",
+    "tags": ["Restaurantes", "Vegano"],
+    "imagem": "/imagens/mamma-veg.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Escolha Biô",
+    "localizacao": "Itacorubi",
+    "descricao": "A Escolha Biô é uma padaria e confeitaria vegana especializada em produtos como pães, pizzas, bolos, brownies e outros itens de confeitaria. O estabelecimento é uma opção interessante para quem procura alimentação vegana e também produtos sem glúten, com possibilidade de compra para levar ou de encomendas.",
+    "tags": ["Cafés", "Vegano"],
+    "imagem": "/imagens/escolha-bio.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Kairú - Cozinha Vegetal Autoral",
+    "localizacao": "Santa Mônica",
+    "descricao": "O Kairú trabalha com uma proposta de cozinha vegetal autoral, reunindo hambúrgueres, falafel, acompanhamentos, bebidas e outras preparações inspiradas na culinária contemporânea. O espaço tem uma proposta descontraída e é uma opção para quem quer experimentar pratos à base de vegetais em um ambiente informal.",
+    "tags": ["Restaurantes", "Vegano"],
+    "imagem": "/imagens/kairu.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Espaço Nutrir",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "O Espaço Nutrir é um restaurante voltado para uma alimentação natural e saudável, com opções vegetarianas e veganas em seu cardápio. Localizado na Lagoa da Conceição, é uma alternativa para quem procura uma refeição durante um passeio pela região e prefere preparações com maior presença de vegetais e ingredientes naturais.",
+    "tags": ["Restaurantes", "Vegano"],
+    "imagem": "/imagens/espaco-nutrir.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Bulegreen Café & Brunch",
+    "localizacao": "Coqueiros",
+    "descricao": "O Bulegreen Café & Brunch é uma cafeteria voltada para cafés, brunches, lanches e refeições leves. O espaço combina um ambiente descontraído com opções variadas para diferentes momentos do dia, sendo uma boa escolha para um café tranquilo ou para fazer uma refeição sem pressa durante um passeio pela região continental.",
+    "tags": ["Cafés"],
+    "imagem": "/imagens/bulegreen.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Boni's Bar",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "O Boni's Bar é um dos estabelecimentos tradicionais da Lagoa da Conceição e oferece uma combinação de bebidas, petiscos e refeições em um ambiente descontraído. O local é especialmente interessante durante a noite, quando a região da Lagoa concentra grande movimento de moradores e visitantes em busca de gastronomia e vida noturna.",
+    "tags": ["Bares"],
+    "imagem": "/imagens/bonis.jpg"
+  },
+  {
+    "id": 7,
+    "titulo": "Centro Bugio",
+    "localizacao": "Centro",
+    "descricao": "O Centro Bugio é um bar localizado no centro histórico de Florianópolis, conhecido pelo ambiente descontraído e pela programação voltada para quem deseja sair à noite. O espaço combina bebidas, petiscos e uma atmosfera movimentada, sendo uma opção para conhecer um pouco da vida noturna da região central da cidade.",
+    "tags": ["Bares"],
+    "imagem": "/imagens/bugio.jpg"
+  },
+  {
+    "id": 8,
+    "titulo": "Bar do Noel",
+    "localizacao": "Centro",
+    "descricao": "O Bar do Noel está localizado no centro de Florianópolis e oferece um ambiente descontraído para quem procura bebidas, petiscos e encontros com amigos. A localização permite combinar a visita ao bar com um passeio pelo centro histórico, tornando o estabelecimento uma opção prática para conhecer a gastronomia e a vida noturna da região.",
+    "tags": ["Bares"],
+    "imagem": "/imagens/noel.jpg"
+  },
+  {
+    "id": 9,
+    "titulo": "Deli - Sucos, Saladas, Cafés e Sanduíches",
+    "localizacao": "Centro",
+    "descricao": "A Deli é uma opção de alimentação no centro de Florianópolis com foco em sucos, saladas, cafés e sanduíches. O estabelecimento é especialmente interessante para quem procura uma refeição mais rápida durante um passeio pela região central, com opções voltadas para quem prefere preparações mais leves e alternativas à alimentação tradicional.",
+    "tags": ["Cafés", "Vegano"],
+    "imagem": "/imagens/deli.jpg"
+  },
+  {
+    "id": 10,
+    "titulo": "Girassol Veg",
+    "localizacao": "Lagoa da Conceição",
+    "descricao": "O Girassol Veg oferece refeições, lanches, doces, salgados, bebidas e outras opções à base de ingredientes vegetais. O espaço possui uma proposta descontraída e fica em uma das áreas mais movimentadas da Lagoa da Conceição, sendo uma alternativa para quem deseja combinar gastronomia vegana com um passeio pela região.",
+    "tags": ["Restaurantes", "Vegano"],
+    "imagem": "/imagens/girassol-veg.jpg"
+  }
+]

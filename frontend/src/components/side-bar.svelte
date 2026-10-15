@@ -21,25 +21,25 @@
 
   <button class="side-bar-option" onclick={() => { opcao_escolhida("home"); close() }}>Home</button>
 
-  <button class="side-bar-option" onclick={() => { opcao_escolhida("turismo"); close() } }>Pontos Turísticos</button>
+  <button class="side-bar-option" onclick={() => { opcao_escolhida("praias"); close() } }>Praias</button>
  
-  <button class="side-bar-option" onclick={() => { opcao_escolhida("roteiros"); close() } }>Roteiros</button>
+  <button class="side-bar-option" onclick={() => { opcao_escolhida("parques"); close() } }>Parques</button>
+ 
+  <button class="side-bar-option" onclick={() => { opcao_escolhida("historicos"); close() } }>Históricos</button>
+
+  <button class="side-bar-option" onclick={() => { opcao_escolhida("trilhas"); close() } }>Trilhas</button>
  
   <button class="side-bar-option" onclick={() => { opcao_escolhida("gastronomia"); close() } }>Gastronomia</button>
-
-  <button class="side-bar-option" onclick={() => { opcao_escolhida("hospedagem"); close() } }>Hospedagem</button>
  
-  <button class="side-bar-option" onclick={() => { opcao_escolhida("eventos"); close() } }>Eventos</button>
- 
-  <button class="side-bar-option" onclick={() => { opcao_escolhida("transporte"); close() } }>Transporte</button>
+  <button class="side-bar-option" onclick={() => { opcao_escolhida("hospedagem"); close() } }>Hospedagens</button>
   
   <hr>
 
-  <button onclick={close} class="side-bar-option">Favoritos</button>
+  <button onclick={() => { opcao_escolhida("favoritos"); close() }} class="side-bar-option">Favoritos</button>
  
-  <button onclick={close} class="side-bar-option">Configurações</button>
+  <!--<button onclick={close} class="side-bar-option">Configurações</button>-->
  
-  <button onclick={close} class="side-bar-option">Sobre o website</button>
+  <button onclick={() => { opcao_escolhida("sobre"); close() }} class="side-bar-option">Sobre o Guia</button>
 
 
 </section>
