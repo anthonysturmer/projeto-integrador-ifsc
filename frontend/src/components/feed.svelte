@@ -28,7 +28,6 @@ async function carregar_posts(categoria) {
     if (categoria === "favoritos" && !token) {
         posts = [];
         favoritos = [];
-        alert("Faça login para ver seus favoritos.");
         return;
     }
 
@@ -168,66 +167,9 @@ async function favoritar(post) {
 
 
 <section>
-{#if current_section === "praias"}
-
-    <div class="top-buttons">
-        <button>Todos</button>
-        <button>Norte</button>
-        <button>Leste</button>
-        <button>Sul</button>
-    </div>
-
-{:else if current_section === "parques"}
-
-    <div class="top-buttons">
-        <button>Todos</button>
-        <button>Gratuito</button>
-        <button>Natureza</button>
-    </div>
-
-{:else if current_section === "historicos"}
-
-    <div class="top-buttons">
-        <button>Todos</button>
-        <button>Gratuito</button>
-        <button>Pago</button>
-    </div>
-
-{:else if current_section === "trilhas"}
-
-    <div class="top-buttons">
-        <button>Todos</button>
-        <button>Fácil</button>
-        <button>Média</button>
-        <button>Difícil</button>
-    </div>
-
-{:else if current_section === "gastronomia"}
-
-    <div class="top-buttons">
-        <button>Todos</button>
-        <button>Restaurantes</button>
-        <button>Cafés</button>
-        <button>Bares</button>
-        <button>Vegano</button>
-    </div>
-
-{:else if current_section === "hospedagem"}
-
-    <div class="top-buttons">
-        <button>Todos</button>
-        <button>Hotéis</button>
-        <button>Pousadas</button>
-        <button>Hostels</button>
-        <button>Resorts</button>
-    </div>
 
 
-{:else if current_section === "favoritos"}
-
-    <p>Favoritos</p>
-
-{:else if current_section === "sobre"}
+{#if current_section === "sobre"}
 
 <h2>Sobre o Guia Floripa</h2>
 
@@ -264,12 +206,6 @@ async function favoritar(post) {
                 {post.descricao}
             </p>
 
-            <div class="tags">
-            {#each post.tag as tag}
-                <span> {tag}</span>             
-            {/each}
-
-            </div>
         </div>
         <button 
         class="botao-favorito" 

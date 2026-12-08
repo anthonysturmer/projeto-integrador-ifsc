@@ -35,7 +35,20 @@
   
   <hr>
 
-  <button onclick={() => { opcao_escolhida("favoritos"); close() }} class="side-bar-option">Favoritos</button>
+  <button onclick={() => {
+    
+            let cadastrado = !!localStorage.getItem("access_token");
+                
+                    if (cadastrado) {
+                        opcao_escolhida("favoritos"); close() 
+                        
+                    } else {
+                        alert("Faça login para ver seus favoritos.");
+                    }
+                }
+            } 
+            
+            class="side-bar-option">Favoritos</button>
  
   <!--<button onclick={close} class="side-bar-option">Configurações</button>-->
  

@@ -1,117 +1,47 @@
 <script>
-    let email = $state('');
-    let mensagem = $state('');
-    let erro = $state(false);
-    let carregando = $state(false);
+    let email = $state(
+        localStorage.getItem("user_email") || ""
+    );
 
     let { fechar_menu } = $props();
 
-    const API_URL = import.meta.env.DEV ? "http://127.0.0.1:8000" : "";
-
-    async function carregar_perfil() {
-        const token = localStorage.getItem("access_token");
-
-        if (!token) {
-            email = "";
-            return;
-        }
-
-        try {
-            const resposta = await fetch(`${API_URL}/api/me`, {
-                headers: {
-                    Authorization: `Bearer ${token}`
-                }
-            });
-
-            const dados = await resposta.json();
-
-            if (!resposta.ok) {
-                throw new Error(
-                    typeof dados.detail === "string"
-                        ? dados.detail
-                        : "Não foi possível carregar o perfil."
-                );
-            }
-
-            email = dados.email;
-
-        } catch (error) {
-            erro = true;
-            mensagem = error.message || "Erro ao carregar o perfil.";
-        }
-    }
-
-
-    $effect(() => {
-        carregar_perfil();
-    });
-
     function sair() {
         localStorage.removeItem("access_token");
+        localStorage.removeItem("user_email");
 
         window.dispatchEvent(new Event("login-atualizado"));
-
         fechar_menu();
     }
-
-
-    async function deletar_perfil() {
-        const confirmado = confirm(
-            "Tem certeza de que deseja excluir sua conta? Essa ação pode ser permanente."
-        );
-
-        if (!confirmado) return;
-
-        mensagem = "A exclusão de contas ainda precisa ser implementada no backend.";
-        erro = true;
-    }
 </script>
-
 
 <div>
     <section>
         <button class="close_menu_button" onclick={fechar_menu}>x</button>
-        
         
         <svg class="profile-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
               <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
               <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
         </svg>
 
-
-        <h3>exemplo@gmail.com</h3>
-
+    
+        {#if email}
+            <h3>{email}</h3>
+        {/if}
 
         <button 
             class="sair_botao"  
-            disabled={carregando}
-              onclick={remover_perfil}
+            onclick={sair}
         >
-            {carregando ? "Entrando..." : "Sair"}
+            Sair
         </button>
-
-        <button 
-            class="deletar_botao"  
-            disabled={carregando}
-            onclick={deletar_perfil}
-        >
-            {carregando ? "Entrando..." : "Deletar perfil"}
-        </button>
-
-
-        {#if mensagem} 
-            <p style:color={erro ? "red" : "green"}>{mensagem}</p> 
-        {/if}    
-    </section>
+   </section>
 </div>
 
-
 <style>
-
-.profile-icon {
-    width: 100px;
-    
-}
+  .profile-icon {
+      width: 100px;
+  }
+  
   div {
     width: 100vw;
     height: 100vh;
@@ -139,7 +69,6 @@
     justify-content: center;
     padding: 30px;
     box-sizing: border-box;
-    
     align-items: center;
   }
 
@@ -147,25 +76,23 @@
     margin: 0px;
     margin-top: 32px;
     margin-bottom: 12px;
+    font-size: 1.1rem;
+    word-break: break-all;
+    text-align: center;
   }
 
-
-  .sair_botao, .deletar_botao {
+  .sair_botao {
     margin-top: 24px;
     padding: 12px;
     background-color: rgb(181, 35, 35);
     color: white;
     border: none;
     border-radius: 8px;
-    font-size: 1rem;
+    font-size: 1.0rem;
     font-weight: bold;
     cursor: pointer;
     transition: background 0.2s;
     width: 100%;
-  }
-
-  .deletar_botao {
-    background-color: rgb(166, 166, 166);
   }
 
   .close_menu_button {

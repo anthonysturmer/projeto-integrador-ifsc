@@ -1,91 +1,79 @@
 [
-  {
-    "id": 1,
-    "titulo": "Praia de Jurerê",
-    "localizacao": "Jurerê Internacional",
-    "descricao": "Localizada no norte da ilha, Jurerê é conhecida pelas águas geralmente tranquilas, pela extensa faixa de areia e pela infraestrutura turística da região. Ao redor da praia há restaurantes, cafés, mercados, hotéis e outros serviços, tornando o local uma opção prática para quem deseja combinar praia, gastronomia e comodidade durante a estadia.",
-    "tags": ["Norte"],
-    "imagem": "/imagens/jurere.jpeg"
-  },
-  {
-    "id": 2,
-    "titulo": "Praia dos Ingleses",
-    "localizacao": "Ingleses do Rio Vermelho",
-    "descricao": "Uma das praias mais conhecidas e movimentadas de Florianópolis, Ingleses possui uma extensa faixa de areia e uma grande variedade de comércio e serviços em seus arredores. A região conta com restaurantes, mercados, hospedagens e outros estabelecimentos, atendendo tanto visitantes que desejam passar algumas horas na praia quanto aqueles que pretendem permanecer por vários dias.",
-    "tags": ["Norte"],
-    "imagem": "/imagens/ingleses.jpg"
-  },
-  {
-    "id": 3,
-    "titulo": "Praia de Canasvieiras",
-    "localizacao": "Canasvieiras",
-    "descricao": "Canasvieiras é uma das regiões turísticas mais tradicionais do norte de Florianópolis e possui uma praia de águas geralmente tranquilas, especialmente procurada por famílias e visitantes durante o verão. O bairro oferece uma ampla estrutura de restaurantes, mercados, hotéis, pousadas e comércio, além de estar próximo de outras praias e atrações do norte da ilha.",
-    "tags": ["Norte"],
-    "imagem": "/imagens/canas.jpeg"
-  },
-  {
-    "id": 4,
-    "titulo": "Praia da Joaquina",
-    "localizacao": "Joaquina",
-    "descricao": "A Praia da Joaquina é uma das principais atrações do leste de Florianópolis e ficou conhecida nacionalmente pelas condições favoráveis para a prática do surfe. A paisagem também é marcada pelas grandes dunas próximas à faixa de areia, que fazem parte da identidade do local. A região é uma alternativa interessante para quem busca natureza, esportes e uma praia com características mais abertas.",
-    "tags": ["Leste"],
-    "imagem": "/imagens/joaquina.jpeg"
-  },
-  {
-    "id": 5,
-    "titulo": "Praia Mole",
-    "localizacao": "Morro da Lagoa",
-    "descricao": "Cercada por vegetação e morros, a Praia Mole apresenta uma paisagem bastante característica do leste da ilha. Suas ondas atraem praticantes de surfe e outros esportes, enquanto a proximidade com a Lagoa da Conceição facilita o acesso a restaurantes, bares e outras atrações. O local também é conhecido pelo ambiente descontraído e pela movimentação durante os meses de verão.",
-    "tags": ["Leste"],
-    "imagem": "/imagens/mole.jpeg"
-  },
-  {
-    "id": 6,
-    "titulo": "Praia da Barra da Lagoa",
-    "localizacao": "Barra da Lagoa",
-    "descricao": "A Barra da Lagoa combina praia, natureza e características de uma antiga comunidade pesqueira. A região possui águas que podem ser mais tranquilas em determinados trechos, além de acesso a trilhas e paisagens naturais. O bairro também oferece restaurantes, pousadas e comércio local, funcionando como uma boa base para conhecer outras praias do leste de Florianópolis.",
-    "tags": ["Leste"],
-    "imagem": "/imagens/barra.jpeg"
-  },
-  {
-    "id": 7,
-    "titulo": "Praia do Campeche",
-    "localizacao": "Campeche",
-    "descricao": "A Praia do Campeche está localizada na costa sudeste da ilha e possui uma extensa faixa de areia voltada para o oceano aberto. A região combina áreas residenciais e comércio local, oferecendo restaurantes, mercados e outros serviços nas proximidades. Em frente à praia está a Ilha do Campeche, um dos principais atrativos da região e uma opção popular de passeio para quem visita Florianópolis.",
-    "tags": ["Sul"],
-    "imagem": "/imagens/campeche.jpeg"
-  },
-  {
-    "id": 8,
-    "titulo": "Praia da Armação",
-    "localizacao": "Armação do Pântano do Sul",
-    "descricao": "A Praia da Armação está localizada em uma tradicional comunidade pesqueira do sul da ilha e preserva características que remetem à história da região. Além da faixa de areia e do contato com o mar, o local possui restaurantes e estabelecimentos ligados à cultura pesqueira. A proximidade com a Praia do Matadeiro e com outras atrações do sul amplia as possibilidades de passeio para quem visita a área.",
-    "tags": ["Sul"],
-    "imagem": "/imagens/armacao.jpeg"
-  },
-  {
-    "id": 9,
-    "titulo": "Praia do Matadeiro",
-    "localizacao": "Pântano do Sul",
-    "descricao": "A Praia do Matadeiro é acessível por uma pequena trilha a partir da região da Armação e possui um ambiente mais preservado e integrado à natureza. Cercada por vegetação e morros, a praia apresenta uma paisagem diferente das áreas mais urbanizadas da ilha. É uma opção especialmente interessante para quem procura um passeio com caminhada, paisagens naturais e uma atmosfera mais tranquila.",
-    "tags": ["Sul"],
-    "imagem": "/imagens/matadeiro.jpeg"
-  },
-  {
-    "id": 10,
-    "titulo": "Praia do Morro das Pedras",
-    "localizacao": "Morro das Pedras",
-    "descricao": "Localizada no sul da ilha, a Praia do Morro das Pedras possui uma extensa faixa de areia e uma paisagem marcada pelas formações rochosas e pelo oceano aberto. A região apresenta um perfil predominantemente residencial, com acesso a comércio e serviços nas áreas próximas. É uma alternativa interessante para quem deseja conhecer uma parte menos centralizada de Florianópolis e aproveitar uma praia com cenário natural marcante.",
-    "tags": ["Sul"],
-    "imagem": "/imagens/morro.jpeg"
-  },
-  {
-  "id": 11,
-  "titulo": "Praia de Santo Antônio de Lisboa",
-  "localizacao": "Santo Antônio de Lisboa",
-  "descricao": "Localizada no noroeste da ilha, a Praia de Santo Antônio de Lisboa faz parte de uma das regiões mais tradicionais de Florianópolis, conhecida pela arquitetura histórica, pelo casario colonial e pela forte ligação com a cultura açoriana. A praia possui uma paisagem voltada para a Baía Norte, com águas mais tranquilas e um cenário especialmente agradável no fim da tarde. Nas proximidades, há restaurantes especializados em frutos do mar, cafés e estabelecimentos que aproveitam a atmosfera histórica e a vista para o mar.",
-  "tags": ["Norte"],
-  "imagem": "/imagens/antonio.jpeg"
-}
-
+    {
+        "id": 1,
+        "titulo": "Praia de Jurerê",
+        "localizacao": "Jurerê Internacional",
+        "descricao": "Localizada no norte da ilha, Jurerê é conhecida pelas águas geralmente tranquilas, pela extensa faixa de areia e pela infraestrutura turística da região. Ao redor da praia há restaurantes, cafés, mercados, hotéis e outros serviços, tornando o local uma opção prática para quem deseja combinar praia, gastronomia e comodidade durante a estadia.",
+        "imagem": "/imagens/jurere.jpeg"
+    },
+    {
+        "id": 2,
+        "titulo": "Praia dos Ingleses",
+        "localizacao": "Ingleses do Rio Vermelho",
+        "descricao": "Uma das praias mais conhecidas e movimentadas de Florianópolis, Ingleses possui uma extensa faixa de areia e uma grande variedade de comércio e serviços em seus arredores. A região conta com restaurantes, mercados, hospedagens e outros estabelecimentos, atendendo tanto visitantes que desejam passar algumas horas na praia quanto aqueles que pretendem permanecer por vários dias.",
+        "imagem": "/imagens/ingleses.jpg"
+    },
+    {
+        "id": 3,
+        "titulo": "Praia de Canasvieiras",
+        "localizacao": "Canasvieiras",
+        "descricao": "Canasvieiras é uma das regiões turísticas mais tradicionais do norte de Florianópolis e possui uma praia de águas geralmente tranquilas, especialmente procurada por famílias e visitantes durante o verão. O bairro oferece uma ampla estrutura de restaurantes, mercados, hotéis, pousadas e comércio, além de estar próximo de outras praias e atrações do norte da ilha.",
+        "imagem": "/imagens/canas.jpeg"
+    },
+    {
+        "id": 4,
+        "titulo": "Praia da Joaquina",
+        "localizacao": "Joaquina",
+        "descricao": "A Praia da Joaquina é uma das principais atrações do leste de Florianópolis e ficou conhecida nacionalmente pelas condições favoráveis para a prática do surfe. A paisagem também é marcada pelas grandes dunas próximas à faixa de areia, que fazem parte da identidade do local. A região é uma alternativa interessante para quem busca natureza, esportes e uma praia com características mais abertas.",
+        "imagem": "/imagens/joaquina.jpeg"
+    },
+    {
+        "id": 5,
+        "titulo": "Praia Mole",
+        "localizacao": "Morro da Lagoa",
+        "descricao": "Cercada por vegetação e morros, a Praia Mole apresenta uma paisagem bastante característica do leste da ilha. Suas ondas atraem praticantes de surfe e outros esportes, enquanto a proximidade com a Lagoa da Conceição facilita o acesso a restaurantes, bares e outras atrações. O local também é conhecido pelo ambiente descontraído e pela movimentação durante os meses de verão.",
+        "imagem": "/imagens/mole.jpeg"
+    },
+    {
+        "id": 6,
+        "titulo": "Praia da Barra da Lagoa",
+        "localizacao": "Barra da Lagoa",
+        "descricao": "A Barra da Lagoa combina praia, natureza e características de uma antiga comunidade pesqueira. A região possui águas que podem ser mais tranquilas em determinados trechos, além de acesso a trilhas e paisagens naturais. O bairro também oferece restaurantes, pousadas e comércio local, funcionando como uma boa base para conhecer outras praias do leste de Florianópolis.",
+        "imagem": "/imagens/barra.jpeg"
+    },
+    {
+        "id": 7,
+        "titulo": "Praia do Campeche",
+        "localizacao": "Campeche",
+        "descricao": "A Praia do Campeche está localizada na costa sudeste da ilha e possui uma extensa faixa de areia voltada para o oceano aberto. A região combina áreas residenciais e comércio local, oferecendo restaurantes, mercados e outros serviços nas proximidades. Em frente à praia está a Ilha do Campeche, um dos principais atrativos da região e uma opção popular de passeio para quem visita Florianópolis.",
+        "imagem": "/imagens/campeche.jpeg"
+    },
+    {
+        "id": 8,
+        "titulo": "Praia da Armação",
+        "localizacao": "Armação do Pântano do Sul",
+        "descricao": "A Praia da Armação está localizada em uma tradicional comunidade pesqueira do sul da ilha e preserva características que remetem à história da região. Além da faixa de areia e do contato com o mar, o local possui restaurantes e estabelecimentos ligados à cultura pesqueira. A proximidade com a Praia do Matadeiro e com outras atrações do sul amplia as possibilidades de passeio para quem visita a área.",
+        "imagem": "/imagens/armacao.jpeg"
+    },
+    {
+        "id": 9,
+        "titulo": "Praia do Matadeiro",
+        "localizacao": "Pântano do Sul",
+        "descricao": "A Praia do Matadeiro é acessível por uma pequena trilha a partir da região da Armação e possui um ambiente mais preservado e integrado à natureza. Cercada por vegetação e morros, a praia apresenta uma paisagem diferente das áreas mais urbanizadas da ilha. É uma opção especialmente interessante para quem procura um passeio com caminhada, paisagens naturais e uma atmosfera mais tranquila.",
+        "imagem": "/imagens/matadeiro.jpeg"
+    },
+    {
+        "id": 10,
+        "titulo": "Praia do Morro das Pedras",
+        "localizacao": "Morro das Pedras",
+        "descricao": "Localizada no sul da ilha, a Praia do Morro das Pedras possui uma extensa faixa de areia e uma paisagem marcada pelas formações rochosas e pelo oceano aberto. A região apresenta um perfil predominantemente residencial, com acesso a comércio e serviços nas áreas próximas. É uma alternativa interessante para quem deseja conhecer uma parte menos centralizada de Florianópolis e aproveitar uma praia com cenário natural marcante.",
+        "imagem": "/imagens/morro.jpeg"
+    },
+    {
+        "id": 11,
+        "titulo": "Praia de Santo Antônio de Lisboa",
+        "localizacao": "Santo Antônio de Lisboa",
+        "descricao": "Localizada no noroeste da ilha, a Praia de Santo Antônio de Lisboa faz parte de uma das regiões mais tradicionais de Florianópolis, conhecida pela arquitetura histórica, pelo casario colonial e pela forte ligação com a cultura açoriana. A praia possui uma paisagem voltada para a Baía Norte, com águas mais tranquilas e um cenário especialmente agradável no fim da tarde. Nas proximidades, há restaurantes especializados em frutos do mar, cafés e estabelecimentos que aproveitam a atmosfera histórica e a vista para o mar.",
+        "imagem": "/imagens/antonio.jpeg"
+    }
 ]

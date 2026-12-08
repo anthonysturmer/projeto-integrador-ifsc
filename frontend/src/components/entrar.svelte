@@ -35,7 +35,9 @@
           }
 
           localStorage.setItem("access_token", dados.access_token);
-          window.dispatchEvent(new Event("storage"));
+          localStorage.setItem("user_email", email);
+
+          window.dispatchEvent(new Event("login-atualizado"));
 
           mensagem = "Login realizado com sucesso!";
           email = "";

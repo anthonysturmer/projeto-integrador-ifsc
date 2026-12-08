@@ -14,13 +14,18 @@
     $effect(() => {
         function atualizar_login() {
             cadastrado = !!localStorage.getItem("access_token");
+            if (!cadastrado) {
+                menu_perfil = false;
+            }
         }
-
-        window.addEventListener("storage", atualizar_login);
-
-        return () => {
-            window.removeEventListener("storage", atualizar_login);
-        };
+        
+      window.addEventListener("storage", atualizar_login);
+      window.addEventListener("login-atualizado", atualizar_login);
+      
+    return () => {
+          window.removeEventListener("storage", atualizar_login);
+          window.removeEventListener("login-atualizado", atualizar_login);
+      };
     });
 
   
@@ -80,13 +85,21 @@
 
 <p>Floripa</p>
 
-{:else if  current_section === "turismo"}
+{:else if  current_section === "praias"}
 
-<p>Turismo</p>
+<p>Praias</p>
 
-{:else if  current_section === "roteiros"}
+{:else if  current_section === "parques"}
 
-<p>Roteiros</p>
+<p>Parques</p>
+
+{:else if  current_section === "historicos"}
+
+<p>Hístoricos</p>
+
+{:else if  current_section === "trilhas"}
+
+<p>Trilhas</p>
 
 {:else if  current_section === "gastronomia"}
 
@@ -96,13 +109,9 @@
 
 <p>Hospedagem</p>
 
-{:else if  current_section === "eventos"}
+{:else if  current_section === "favoritos"}
 
-<p>Eventos</p>
-
-{:else if  current_section === "transporte"}
-
-<p>Transporte</p>
+<p>Favoritos</p>
 
 {/if}
 

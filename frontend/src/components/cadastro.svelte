@@ -3,14 +3,12 @@
     let password = $state('');
     let mensagem = $state('');
     let erro = $state(false);
-    let carregando = $state(false);
 
     let { fechar_menu } = $props();
 
     const API_URL = import.meta.env.DEV ? "http://127.0.0.1:8000" : "";
 
     async function handleRegister() {
-        carregando = true;
         mensagem = "";
         erro = false;
 
@@ -23,17 +21,17 @@
 
             const dados = await resposta.json();
 
-        if (!resposta.ok) {
-            const detalhe = dados.detail;
+            if (!resposta.ok) {
+                const detalhe = dados.detail;
 
-            const mensagemErro = typeof detalhe === "string"
-                ? detalhe
-                : Array.isArray(detalhe)
-                    ? detalhe.map(item => item.msg || JSON.stringify(item)).join(", ")
-                    : JSON.stringify(detalhe) || "Ocorreu um erro no cadastro.";
+                const mensagemErro = typeof detalhe === "string"
+                    ? detalhe
+                    : Array.isArray(detalhe)
+                        ? detalhe.map(item => item.msg || JSON.stringify(item)).join(", ")
+                        : JSON.stringify(detalhe) || "Ocorreu um erro no cadastro.";
 
-            throw new Error(mensagemErro);
-        }
+                throw new Error(mensagemErro);
+            }
 
             mensagem = "Cadastro realizado com sucesso!";
             email = "";
@@ -42,8 +40,6 @@
         } catch (error) {
             erro = true;
             mensagem = error.message || "Erro ao conectar com o servidor.";
-        } finally {
-            carregando = false;
         }
     }
 </script>
@@ -61,10 +57,9 @@
 
         <button 
             class="input_button" 
-            onclick={handleRegister} 
-            disabled={carregando}
+            onclick={handleRegister}
         >
-            {carregando ? "Cadastrando..." : "Cadastrar"}
+            Cadastrar
         </button>
         
         {#if mensagem} 
@@ -141,11 +136,6 @@
     font-weight: bold;
     cursor: pointer;
     transition: background 0.2s;
-  }
-
-  .input_button:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
   }
 
   .close_menu_button {

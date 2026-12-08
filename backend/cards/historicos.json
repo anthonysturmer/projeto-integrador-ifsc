@@ -1,82 +1,72 @@
 [
-  {
-    "id": 1,
-    "titulo": "Palácio Cruz e Sousa",
-    "localizacao": "Praça XV de Novembro",
-    "descricao": "Antiga sede do governo de Santa Catarina, o Palácio Cruz e Sousa é um dos principais exemplares da arquitetura histórica de Florianópolis. O edifício hoje abriga o Museu Histórico de Santa Catarina, com ambientes preservados, mobiliário, documentos e objetos relacionados à história política e cultural do estado. Sua localização, em frente à Praça XV, também facilita a visita a outros pontos importantes do centro histórico.",
-    "tags": ["Gratuito"],
-    "imagem": "/imagens/cruz-e-sousa.jpg"
-  },
-  {
-    "id": 2,
-    "titulo": "Museu Victor Meirelles",
-    "localizacao": "Rua Victor Meirelles, Centro",
-    "descricao": "Instalado na casa onde nasceu o pintor Victor Meirelles, o museu preserva a memória e parte da produção do artista, além de receber exposições relacionadas às artes visuais. O imóvel faz parte do conjunto histórico do centro de Florianópolis e oferece ao visitante a oportunidade de conhecer uma construção tradicional da antiga Desterro. A entrada é gratuita para o público.",
-    "tags": ["Gratuito"],
-    "imagem": "/imagens/victor-meirelles.jpg"
-  },
-  {
-    "id": 3,
-    "titulo": "Fortaleza de São José da Ponta Grossa",
-    "localizacao": "Praia do Forte",
-    "descricao": "Construída no século XVIII para integrar o sistema defensivo da Ilha de Santa Catarina, a Fortaleza de São José da Ponta Grossa preserva muralhas, edificações militares e estruturas utilizadas na defesa da entrada da Baía Norte. O complexo também proporciona vistas para a costa e para as ilhas da região. A visitação regular possui taxa de entrada, com períodos específicos de gratuidade promovidos pela UFSC.",
-    "tags": ["Pago"],
-    "imagem": "/imagens/sao-jose-ponta-grossa.jpg"
-  },
-  {
-    "id": 4,
-    "titulo": "Forte de Santana",
-    "localizacao": "Avenida Beira-Mar Norte",
-    "descricao": "Construído em 1761, o Forte de Santana fazia parte do antigo sistema de defesa da Vila de Nossa Senhora do Desterro e ocupa uma posição estratégica junto ao estreito onde mais tarde seria construída a Ponte Hercílio Luz. O local abriga o Museu de Armas da Polícia Militar Major Lara Ribas e permite observar a relação entre a história militar da cidade e a transformação da paisagem urbana de Florianópolis.",
-    "tags": ["Gratuito"],
-    "imagem": "/imagens/forte-santana.jpg"
-  },
-  {
-    "id": 5,
-    "titulo": "Casa da Alfândega",
-    "localizacao": "Largo da Alfândega",
-    "descricao": "Construída para receber as atividades da alfândega de Florianópolis, a Casa da Alfândega é um importante exemplar da arquitetura histórica do centro da cidade. O edifício esteve ligado durante décadas às atividades portuárias e comerciais da antiga Desterro e atualmente abriga a Galeria do Artesanato Catarinense. O espaço pode ser visitado gratuitamente e fica próximo ao Mercado Público e à área histórica do centro.",
-    "tags": ["Gratuito"],
-    "imagem": "/imagens/casa-da-alfandega.jpg"
-  },
-  {
-    "id": 6,
-    "titulo": "Catedral Metropolitana de Florianópolis",
-    "localizacao": "Praça XV de Novembro",
-    "descricao": "Localizada no coração do centro histórico, a Catedral Metropolitana de Florianópolis ocupa uma área ligada à formação urbana da antiga Desterro. O templo atual preserva elementos arquitetônicos e religiosos que ajudam a contar parte da história da cidade, além de estar inserido em um dos principais conjuntos históricos da capital. A visita é gratuita, respeitando os horários de celebrações religiosas.",
-    "tags": ["Gratuito"],
-    "imagem": "/imagens/catedral.jpg"
-  },
-  {
-    "id": 7,
-    "titulo": "Mercado Público de Florianópolis",
-    "localizacao": "Centro",
-    "descricao": "O Mercado Público é um dos símbolos mais conhecidos de Florianópolis e possui uma longa relação com a atividade comercial da cidade. O espaço tradicionalmente reúne comércio, gastronomia e manifestações da cultura local, além de fazer parte da paisagem histórica da região central. Uma visita permite conhecer um importante ponto de encontro entre moradores e visitantes e observar um pouco da vida cotidiana do centro histórico.",
-    "tags": ["Gratuito"],
-    "imagem": "/imagens/mercado-publico.jpg"
-  },
     {
-    "id": 8,
-    "titulo": "Museu de Florianópolis",
-    "localizacao": "Centro",
-    "descricao": "Instalado na antiga Casa de Câmara e Cadeia, um dos edifícios mais antigos da capital, o Museu de Florianópolis apresenta exposições sobre a formação da cidade, suas transformações urbanas, manifestações culturais e diferentes aspectos da vida dos moradores ao longo do tempo. Localizado na Praça XV de Novembro, o museu é uma boa opção para quem deseja compreender melhor a história de Florianópolis desde o período de Desterro até os dias atuais.",
-    "tags": ["Pago"],
-    "imagem": "/imagens/museu-florianopolis.png"
-  },
-  {
-    "id": 9,
-    "titulo": "Museu do Homem do Sambaqui",
-    "localizacao": "Centro",
-    "descricao": "O Museu do Homem do Sambaqui Padre João Alfredo Rohr reúne um importante acervo arqueológico relacionado aos povos que habitaram o litoral de Santa Catarina antes da colonização europeia. Entre seus objetos estão materiais encontrados em sambaquis e outros sítios arqueológicos, ajudando a apresentar aspectos da vida, dos costumes e da ocupação humana pré-histórica da região. A visita é uma oportunidade de conhecer uma parte muito antiga da história de Florianópolis e do litoral catarinense.",
-    "tags": ["Gratuito"],
-    "imagem": "/imagens/museu-sambaqui.jpg"
-  },
-  {
-    "id": 10,
-   "titulo": "Museu da Escola Catarinense",
-   " localizacao": "Centro",
-   "descricao": "Instalado em um edifício histórico construído no final do século XIX, o Museu da Escola Catarinense preserva e apresenta a memória da educação em Santa Catarina. Seu acervo reúne livros, documentos, fotografias, móveis, objetos escolares e outros materiais que ajudam a mostrar como o ensino e a vida escolar se transformaram ao longo do tempo. Além do acervo, o próprio prédio é parte importante da visita, graças às suas características arquitetônicas e ao seu valor histórico para Florianópolis.",
-   "tags": ["Gratuito"],
-   "imagem": "/imagens/museu-escola.jpg"
-  }
+        "id": 1,
+        "titulo": "Palácio Cruz e Sousa",
+        "localizacao": "Praça XV de Novembro",
+        "descricao": "Antiga sede do governo de Santa Catarina, o Palácio Cruz e Sousa é um dos principais exemplares da arquitetura histórica de Florianópolis. O edifício hoje abriga o Museu Histórico de Santa Catarina, com ambientes preservados, mobiliário, documentos e objetos relacionados à história política e cultural do estado. Sua localização, em frente à Praça XV, também facilita a visita a outros pontos importantes do centro histórico.",
+        "imagem": "/imagens/cruz-e-sousa.jpg"
+    },
+    {
+        "id": 2,
+        "titulo": "Museu Victor Meirelles",
+        "localizacao": "Rua Victor Meirelles, Centro",
+        "descricao": "Instalado na casa onde nasceu o pintor Victor Meirelles, o museu preserva a memória e parte da produção do artista, além de receber exposições relacionadas às artes visuais. O imóvel faz parte do conjunto histórico do centro de Florianópolis e oferece ao visitante a oportunidade de conhecer uma construção tradicional da antiga Desterro. A entrada é gratuita para o público.",
+        "imagem": "/imagens/victor-meirelles.jpg"
+    },
+    {
+        "id": 3,
+        "titulo": "Fortaleza de São José da Ponta Grossa",
+        "localizacao": "Praia do Forte",
+        "descricao": "Construída no século XVIII para integrar o sistema defensivo da Ilha de Santa Catarina, a Fortaleza de São José da Ponta Grossa preserva muralhas, edificações militares e estruturas utilizadas na defesa da entrada da Baía Norte. O complexo também proporciona vistas para a costa e para as ilhas da região. A visitação regular possui taxa de entrada, com períodos específicos de gratuidade promovidos pela UFSC.",
+        "imagem": "/imagens/sao-jose-ponta-grossa.jpg"
+    },
+    {
+        "id": 4,
+        "titulo": "Forte de Santana",
+        "localizacao": "Avenida Beira-Mar Norte",
+        "descricao": "Construído em 1761, o Forte de Santana fazia parte do antigo sistema de defesa da Vila de Nossa Senhora do Desterro e ocupa uma posição estratégica junto ao estreito onde mais tarde seria construída a Ponte Hercílio Luz. O local abriga o Museu de Armas da Polícia Militar Major Lara Ribas e permite observar a relação entre a história militar da cidade e a transformação da paisagem urbana de Florianópolis.",
+        "imagem": "/imagens/forte-santana.jpg"
+    },
+    {
+        "id": 5,
+        "titulo": "Casa da Alfândega",
+        "localizacao": "Largo da Alfândega",
+        "descricao": "Construída para receber as atividades da alfândega de Florianópolis, a Casa da Alfândega é um importante exemplar da arquitetura histórica do centro da cidade. O edifício esteve ligado durante décadas às atividades portuárias e comerciais da antiga Desterro e atualmente abriga a Galeria do Artesanato Catarinense. O espaço pode ser visitado gratuitamente e fica próximo ao Mercado Público e à área histórica do centro.",
+        "imagem": "/imagens/casa-da-alfandega.jpg"
+    },
+    {
+        "id": 6,
+        "titulo": "Catedral Metropolitana de Florianópolis",
+        "localizacao": "Praça XV de Novembro",
+        "descricao": "Localizada no coração do centro histórico, a Catedral Metropolitana de Florianópolis ocupa uma área ligada à formação urbana da antiga Desterro. O templo atual preserva elementos arquitetônicos e religiosos que ajudam a contar parte da história da cidade, além de estar inserido em um dos principais conjuntos históricos da capital. A visita é gratuita, respeitando os horários de celebrações religiosas.",
+        "imagem": "/imagens/catedral.jpg"
+    },
+    {
+        "id": 7,
+        "titulo": "Mercado Público de Florianópolis",
+        "localizacao": "Centro",
+        "descricao": "O Mercado Público é um dos símbolos mais conhecidos de Florianópolis e possui uma longa relação com a atividade comercial da cidade. O espaço tradicionalmente reúne comércio, gastronomia e manifestações da cultura local, além de fazer parte da paisagem histórica da região central. Uma visita permite conhecer um importante ponto de encontro entre moradores e visitantes e observar um pouco da vida cotidiana do centro histórico.",
+        "imagem": "/imagens/mercado-publico.jpg"
+    },
+    {
+        "id": 8,
+        "titulo": "Museu de Florianópolis",
+        "localizacao": "Centro",
+        "descricao": "Instalado na antiga Casa de Câmara e Cadeia, um dos edifícios mais antigos da capital, o Museu de Florianópolis apresenta exposições sobre a formação da cidade, suas transformações urbanas, manifestações culturais e diferentes aspectos da vida dos moradores ao longo do tempo. Localizado na Praça XV de Novembro, o museu é uma boa opção para quem deseja compreender melhor a história de Florianópolis desde o período de Desterro até os dias atuais.",
+        "imagem": "/imagens/museu-florianopolis.png"
+    },
+    {
+        "id": 9,
+        "titulo": "Museu do Homem do Sambaqui",
+        "localizacao": "Centro",
+        "descricao": "O Museu do Homem do Sambaqui Padre João Alfredo Rohr reúne um importante acervo arqueológico relacionado aos povos que habitaram o litoral de Santa Catarina antes da colonização europeia. Entre seus objetos estão materiais encontrados em sambaquis e outros sítios arqueológicos, ajudando a apresentar aspectos da vida, dos costumes e da ocupação humana pré-histórica da região. A visita é uma oportunidade de conhecer uma parte muito antiga da história de Florianópolis e do litoral catarinense.",
+        "imagem": "/imagens/museu-sambaqui.jpg"
+    },
+    {
+        "id": 10,
+        "titulo": "Museu da Escola Catarinense",
+        " localizacao": "Centro",
+        "descricao": "Instalado em um edifício histórico construído no final do século XIX, o Museu da Escola Catarinense preserva e apresenta a memória da educação em Santa Catarina. Seu acervo reúne livros, documentos, fotografias, móveis, objetos escolares e outros materiais que ajudam a mostrar como o ensino e a vida escolar se transformaram ao longo do tempo. Além do acervo, o próprio prédio é parte importante da visita, graças às suas características arquitetônicas e ao seu valor histórico para Florianópolis.",
+        "imagem": "/imagens/museu-escola.jpg"
+    }
 ]
