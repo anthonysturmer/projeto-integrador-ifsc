@@ -361,16 +361,20 @@ section {
     width: 190px;
     min-width: 190px;
 
+    position: relative;
     overflow: hidden;
 }
 
 .card-image img {
+    position: absolute;
+    inset: 0;
+
     width: 100%;
     height: 100%;
 
     display: block;
-
     object-fit: cover;
+    object-position: center;
 
     transition: transform 0.3s ease;
 }
