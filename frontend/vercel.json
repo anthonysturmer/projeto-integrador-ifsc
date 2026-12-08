@@ -1,0 +1,12 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/:path*",
+            "destination": "https://projeto-integrador-ifsc.onrender.com/api/:path*"
+        },
+        {
+            "source": "/imagens/:path*",
+            "destination": "https://projeto-integrador-ifsc.onrender.com/imagens/:path*"
+        }
+    ]
+}
