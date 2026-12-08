@@ -1,72 +1,72 @@
 [
     {
         "id": 1,
-        "titulo": "LK Design Hotel Florianópolis",
-        "localizacao": "Centro",
-        "descricao": "Localizado na Avenida Beira-Mar Norte, o LK Design Hotel oferece uma hospedagem de padrão elevado em uma das regiões mais conhecidas da cidade. A proximidade com a orla facilita o acesso a restaurantes, áreas de lazer e diferentes pontos do centro de Florianópolis. É uma alternativa para quem busca conforto e uma localização mais central durante a viagem.",
-        "imagem": "/imagens/lk-design.jpeg"
+        "titulo": "LK Design Hotel",
+        "localizacao": "Centro – Beira-Mar Norte",
+        "descricao": "Hotel contemporâneo com arquitetura sofisticada, acomodações confortáveis e piscina na cobertura. Sua localização permite aproveitar a Beira-Mar Norte e conhecer atrações do centro da cidade.",
+        "imagem": "/imagens/lk-design.jpg"
     },
     {
         "id": 2,
-        "titulo": "Hotel Sete Ilhas",
+        "titulo": "IL Campanario Villaggio Resort",
         "localizacao": "Jurerê Internacional",
-        "descricao": "O Hotel Sete Ilhas está localizado próximo à praia de Jurerê Internacional, em uma das áreas turísticas mais procuradas do norte da ilha. A hospedagem combina acesso conveniente à praia com uma atmosfera mais tranquila, sendo uma opção interessante para quem deseja aproveitar o litoral e permanecer próximo a restaurantes, comércio e outros serviços da região.",
-        "imagem": "/imagens/sete-ilhas.jpeg"
+        "descricao": "Resort com arquitetura inspirada no estilo mediterrâneo, piscinas, restaurantes e estrutura de lazer. Uma opção para famílias e visitantes que procuram conforto próximo à praia.",
+        "imagem": "/imagens/il-campanario.jpg"
     },
     {
         "id": 3,
-        "titulo": "Costa Norte Ingleses",
-        "localizacao": "Ingleses do Rio Vermelho",
-        "descricao": "Localizado na região da Praia dos Ingleses, o Costa Norte Ingleses oferece uma alternativa de hospedagem próxima ao mar e a diversas opções de comércio e alimentação. A localização facilita o acesso à extensa faixa de areia dos Ingleses e a outras praias do norte da ilha, sendo especialmente interessante para quem pretende passar boa parte da viagem na região.",
-        "imagem": "/imagens/costa-norte.jpeg"
+        "titulo": "Hotel Sete Ilhas",
+        "localizacao": "Jurerê",
+        "descricao": "Hotel próximo ao mar, com apartamentos e ambiente acolhedor. Ideal para visitantes que desejam aproveitar a praia e descansar em uma região tranquila do norte da ilha.",
+        "imagem": "/imagens/sete-ilhas.jpg"
     },
     {
         "id": 4,
-        "titulo": "Pousada Mar de Dentro",
-        "localizacao": "Santo Antônio de Lisboa",
-        "descricao": "A Pousada Mar de Dentro está localizada na região de Santo Antônio de Lisboa, próxima à baía e ao tradicional núcleo histórico do bairro. O local oferece uma experiência de hospedagem mais tranquila, cercada pela atmosfera característica da região e pela proximidade de restaurantes e construções históricas. É uma opção interessante para quem prefere um ambiente mais sossegado e com identidade local.",
-        "imagem": "/imagens/mar-de-dentro.jpeg"
+        "titulo": "Jurerê Beach Village",
+        "localizacao": "Jurerê",
+        "descricao": "Hospedagem com estrutura de lazer, piscinas e acomodações equipadas. Oferece praticidade para quem deseja aproveitar a praia e as atrações de Jurerê.",
+        "imagem": "/imagens/jurere-beach-village.jpg"
     },
     {
         "id": 5,
-        "titulo": "Pousada Ilha do Campeche",
-        "localizacao": "Campeche",
-        "descricao": "Localizada no bairro do Campeche, a pousada fica próxima à praia e oferece acesso conveniente a uma das regiões mais procuradas do sul de Florianópolis. A área combina comércio local, restaurantes e uma extensa faixa de areia, além da possibilidade de passeios para a Ilha do Campeche. É uma alternativa adequada para quem deseja ficar próximo à praia sem abrir mão de serviços por perto.",
-        "imagem": "/imagens/pousada-ilha-do-campeche.jpeg"
+        "titulo": "Costa Norte Ingleses",
+        "localizacao": "Praia dos Ingleses",
+        "descricao": "Hotel localizado à beira-mar, com piscina, restaurante e espaços de lazer. Uma alternativa para famílias e turistas que desejam aproveitar a Praia dos Ingleses.",
+        "imagem": "/imagens/costa-norte.jpg"
     },
     {
         "id": 6,
-        "titulo": "Pousada Barbroch",
-        "localizacao": "Canasvieiras",
-        "descricao": "A Pousada Barbroch está situada em Canasvieiras, uma das regiões tradicionalmente voltadas ao turismo no norte de Florianópolis. A proximidade com a praia e com estabelecimentos comerciais torna a localização prática para visitantes que desejam fazer grande parte dos passeios a pé. A região também funciona como ponto de partida para conhecer outras praias do norte da ilha.",
-        "imagem": "/imagens/barbroch.jpeg"
+        "titulo": "Slaviero Ingleses Convention",
+        "localizacao": "Praia dos Ingleses",
+        "descricao": "Hotel com estrutura para hospedagem de lazer e negócios, oferecendo acomodações confortáveis e proximidade com a praia. Uma opção para diferentes perfis de visitantes.",
+        "imagem": "/imagens/slaviero-ingleses.jpg"
     },
     {
         "id": 7,
-        "titulo": "Floripa Surf Hostel",
-        "localizacao": "Barra da Lagoa",
-        "descricao": "Localizado na Barra da Lagoa, o Floripa Surf Hostel é uma opção voltada principalmente para viajantes que procuram uma hospedagem mais econômica e um ambiente social. A localização permite fácil acesso à praia, à comunidade local e a trilhas da região leste. É uma alternativa especialmente interessante para quem pretende conhecer Florianópolis, praticar atividades ao ar livre e interagir com outros viajantes.",
-        "imagem": "/imagens/floripa-surf-hostel.jpeg"
+        "titulo": "Pousada Ilha Faceira",
+        "localizacao": "Campeche",
+        "descricao": "Pousada com ambiente tranquilo, jardins e piscina, próxima à Praia do Campeche. Indicada para quem procura descanso e contato com a natureza.",
+        "imagem": "/imagens/ilha-faceira.jpg"
     },
     {
         "id": 8,
-        "titulo": "On The Road Hostel",
-        "localizacao": "Campeche",
-        "descricao": "O On The Road Hostel fica na região do Campeche, permitindo acesso às praias do sul e a diferentes estabelecimentos do bairro. O perfil de hostel é adequado para viajantes que procuram uma opção mais simples e descontraída, especialmente aqueles interessados em conhecer outros visitantes durante a viagem. A localização também facilita a exploração das áreas naturais e praias próximas.",
-        "imagem": "/imagens/on-the-road.jpeg"
+        "titulo": "Porto da Ilha Hotel",
+        "localizacao": "Centro",
+        "descricao": "Hotel urbano com estrutura moderna, acomodações confortáveis e localização estratégica. Facilita o acesso ao Mercado Público, ao Centro Histórico e aos serviços da cidade.",
+        "imagem": "/imagens/porto-da-ilha.jpg"
     },
     {
         "id": 9,
-        "titulo": "Costão do Santinho Resort",
-        "localizacao": "Praia do Santinho",
-        "descricao": "O Costão do Santinho Resort está localizado junto à Praia do Santinho, no norte de Florianópolis, em uma área cercada por natureza e voltada para uma experiência de hospedagem completa. O complexo reúne diferentes estruturas de lazer, alimentação e atividades, permitindo que os hóspedes aproveitem grande parte da estadia dentro do próprio resort. A localização também oferece acesso às paisagens naturais e praias da região.",
-        "imagem": "/imagens/costao-do-santinho.jpeg"
+        "titulo": "Faial Prime Suites",
+        "localizacao": "Centro",
+        "descricao": "Hotel com suítes confortáveis, restaurante e estrutura para receber turistas e viajantes a trabalho. Sua localização facilita os passeios pelo centro de Florianópolis.",
+        "imagem": "/imagens/faial-prime.jpg"
     },
     {
         "id": 10,
-        "titulo": "Il Campanario Villaggio Resort",
-        "localizacao": "Jurerê Internacional",
-        "descricao": "O Il Campanario Villaggio Resort está localizado em Jurerê Internacional, próximo à praia e a uma área com ampla oferta de restaurantes, lojas e serviços. O empreendimento oferece uma estrutura voltada para quem busca uma estadia com maior variedade de comodidades e atividades no próprio local. Sua localização também facilita explorar uma das regiões turísticas mais conhecidas do norte da ilha.",
-        "imagem": "/imagens/il-campanario.jpeg"
+        "titulo": "Hotel São Sebastião da Praia",
+        "localizacao": "Campeche",
+        "descricao": "Hotel com chalés, quartos e área de lazer cercada por vegetação. Uma opção para quem deseja aproveitar a região do Campeche em um ambiente tranquilo.",
+        "imagem": "/imagens/sao-sebastiao.jpg"
     }
 ]

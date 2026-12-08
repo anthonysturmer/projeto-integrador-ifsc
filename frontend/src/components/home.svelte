@@ -9,7 +9,7 @@
 
         <h1>Descubra Florianópolis</h1>
 
-        <p>Tudo o que você precisa para aproveitar a ilha da magia.</p>
+        <p>Tudo o que você precisa para aproveitar Florianópolis.</p>
 
     </header>
 
