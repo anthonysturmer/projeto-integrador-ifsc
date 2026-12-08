@@ -18,9 +18,8 @@
 
 
 
-    const API_URL = import.meta.env.DEV
-        ? "http://127.0.0.1:8000"
-        : "";
+    const API_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? "http://127.0.0.1:8000" : "");
+
 
 async function carregar_posts(categoria) {
     const token = localStorage.getItem("access_token");
@@ -196,7 +195,7 @@ async function favoritar(post) {
     
     <div class="card">
         <div class="card-image">
-            <img src="{post.imagem}" alt="florianópolis">
+            <img src={`${API_URL}${post.imagem}`} alt="florianópolis">
         </div>
 
         <div class="card-content">

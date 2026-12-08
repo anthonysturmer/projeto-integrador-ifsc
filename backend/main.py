@@ -158,6 +158,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+        "https://projeto-integrador-ifsc.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["GET", "POST", "DELETE"],
@@ -314,16 +315,3 @@ def remover_favorito(
     return {"mensagem": "Favorito removido"}
 
 
-DIST_DIR = BASE_DIR.parent / "frontend" / "dist"
-
-if not (DIST_DIR / "index.html").is_file():
-    raise RuntimeError(
-        f"Frontend não encontrado em {DIST_DIR}. "
-        "Execute 'npm run build' na pasta frontend."
-    )
-
-app.mount(
-    "/",
-    StaticFiles(directory=str(DIST_DIR), html=True),
-    name="frontend",
-)
