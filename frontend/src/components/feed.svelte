@@ -64,9 +64,9 @@ async function carregar_posts(categoria) {
             );
 
             if (!respostaFavoritos.ok) {
-                throw new Error("Erro ao carregar os favoritos.");
+                favoritos = [];
+                return;
             }
-
             const dadosFavoritos = await respostaFavoritos.json();
 
             favoritos = dadosFavoritos.map(
